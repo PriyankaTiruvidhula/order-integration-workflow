@@ -1,0 +1,2 @@
+{"order_id": "SO-1002", "customer_id": "C-205", "currency": "XXX", "payment_terms": "NET30",
+ "order_date": "2026-12-02", "lines": [{"sku": "A", "quantity": 1, "unit_price": 10}]}
